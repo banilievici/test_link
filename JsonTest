@@ -1,0 +1,26 @@
+[
+    {
+        "vacancyTitle": "sdadada",
+        "salary": 1231,
+        "noOfApplicants": 3434,
+        "vacancyStartDate": "12-12-2020"
+    },
+    {
+        "vacancyTitle": "dfgfdg",
+        "salary": 143224,
+        "noOfApplicants": 123,
+        "vacancyStartDate": "12-12-2020"
+    },
+    {
+        "vacancyTitle": "dfgfdg",
+        "salary": 143224,
+        "noOfApplicants": 123,
+        "vacancyStartDate": "12-12-2020"
+    },
+    {
+        "vacancyTitle": "dfgfdg",
+        "salary": 143224,
+        "noOfApplicants": 123,
+        "vacancyStartDate": "12-12-2020"
+    }
+]
